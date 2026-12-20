@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CineTix - Categories</title>
+    <link rel="stylesheet" href="categories.css">
+</head>
+<body>
+
+    <div class="header">
+        <h2 class="logo">🎬 CineTix</h2>
+        <div class="navbar">
+            <a href="home.html">Home</a>
+            <a href="categories.html" class="active">Categories</a>
+            <a href="movie.html#m1">Book Ticket</a>
+            <a href="index.html">Login</a>
+        </div>
+    </div>
+
+    <h1 class="title">Movie Categories</h1>
+
+    <!-- Region buttons -->
+    <div class="buttons">
+        <button onclick="showRegion('all')">All</button>
+        <button onclick="showRegion('pakistan')">Pakistan</button>
+        <button onclick="showRegion('india')">India</button>
+        <button onclick="showRegion('america')">America</button>
+    </div>
+    <p class="selected">Showing: <span id="selected">All</span></p>
+
+    <div class="region" id="pakistan">
+        <h2 class="title">Pakistan Movies</h2>
+        <div class="movies">
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/6/62/The_Legend_of_Maula_Jatt.jpeg">
+                <h3>The Legend of Maula Jatt</h3>
+                <p>Action</p>
+                <p class="price">Rs. 1500</p>
+                <a href="movie.html#m1" class="btn">Book Now</a>
+            </div>
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/6/69/Punjab_Nahi_Jaungi.jpg">
+                <h3>Punjab Nahi Jaungi</h3>
+                <p>Comedy</p>
+                <p class="price">Rs. 1200</p>
+                <a href="movie.html#m2" class="btn">Book Now</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="region" id="india">
+        <h2 class="title">India Movies</h2>
+        <div class="movies">
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/d/df/3_idiots_poster.jpg">
+                <h3>3 Idiots</h3>
+                <p>Comedy</p>
+                <p class="price">Rs. 1300</p>
+                <a href="movie.html#m3" class="btn">Book Now</a>
+            </div>
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/9/99/Dangal_Poster.jpg">
+                <h3>Dangal</h3>
+                <p>Drama</p>
+                <p class="price">Rs. 1300</p>
+                <a href="movie.html#m4" class="btn">Book Now</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="region" id="america">
+        <h2 class="title">America Movies</h2>
+        <div class="movies">
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg">
+                <h3>Avengers: Endgame</h3>
+                <p>Action</p>
+                <p class="price">Rs. 1800</p>
+                <a href="movie.html#m5" class="btn">Book Now</a>
+            </div>
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/4/4a/Oppenheimer_%28film%29.jpg">
+                <h3>Oppenheimer</h3>
+                <p>Drama</p>
+                <p class="price">Rs. 1800</p>
+                <a href="movie.html#m6" class="btn">Book Now</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div>
+            <h3>CineTix</h3>
+            <p>Book movie tickets online.</p>
+        </div>
+        <div>
+            <h3>Contact Us</h3>
+            <p>Phone: +92 300 1234567</p>
+            <p>Email: support@cinetix.com</p>
+            <p>Address: Blue Area, Islamabad</p>
+        </div>
+        <div>
+            <h3>Follow Us</h3>
+            <p><a href="https://www.facebook.com/" target="_blank">Facebook</a></p>
+            <p><a href="https://www.instagram.com/" target="_blank">Instagram</a></p>
+            <p><a href="https://x.com/" target="_blank">Twitter</a></p>
+        </div>
+    </div>
+
+    <script src="categories.js"></script>
+</body>
+</html>
